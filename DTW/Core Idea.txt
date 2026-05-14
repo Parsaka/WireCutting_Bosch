@@ -1,0 +1,50 @@
+Next Presentation Roadmap and Improvement Suggestions:
+1. Introduction:
+
+Briefly revisit the project's core idea and objectives.
+Outline the current findings and performance metrics.
+2. Clustering Analysis:
+
+Present the clustering results with silhouette scores and cluster sizes.
+Highlight the issues with current clustering (e.g., high noise in DBSCAN, poor silhouette scores).
+Explain the methodology used (e.g., KMeans with DTW).
+3. Dimensionality Reduction and Visualization:
+
+Show the t-SNE and PCA results.
+
+
+-
+Normalization/Scaling:
+
+Why: Features with different scales can disproportionately influence the clustering process. Normalizing the data ensures each feature contributes equally.
+How: Use Min-Max Scaling, Standardization (Z-score normalization), or Robust Scaling (less sensitive to outliers).
+Feature Engineering:
+
+Why: Creating new features or transforming existing ones can provide additional insights and improve clustering performance.
+How:
+Temporal Features: Extract features like time of day, day of the week, etc., if your data is time-series based.
+Statistical Features: Compute mean, median, variance, and other statistical measures for different segments of your data.
+
+
+--------------
+
+k mean and Shape-Based Clustering: with  autoencoders.
+k mean and Shape-Based Clustering: with  embedding.
+
+
+
+
+
+Shape-based methods focus on clustering time series based on their overall shape rather than specific values.
+
+Steps:
+
+Preprocess the data.
+Use shape-based distance metrics (e.g., shapeDTW, Euclidean distance on normalized data).
+Apply a clustering algorithm (e.g., KMeans, Hierarchical Clustering) with the shape-based distance metric.
+Why:
+Shape-based clustering can be effective when the overall pattern or trend of the time series is more important than exact values.
+
+
+--------
+

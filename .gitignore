@@ -1,0 +1,12 @@
+*.parquet
+*.csv
+*.xlsx
+*.pkl
+*.pickle
+*.zip
+*.rar
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.log
